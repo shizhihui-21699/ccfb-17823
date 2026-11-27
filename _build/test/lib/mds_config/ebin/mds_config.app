@@ -1,0 +1,1 @@
+{application,mds_config,[{modules,['Elixir.MdsConfig','Elixir.MdsConfig.Application','Elixir.MdsConfig.StaticCache','Elixir.MdsConfig.Store','Elixir.MdsConfig.Throttle']},{optional_applications,[]},{applications,[kernel,stdlib,elixir,logger]},{description,"mds_config"},{registered,[]},{vsn,"0.1.0"},{mod,{'Elixir.MdsConfig.Application',[]}}]}.
